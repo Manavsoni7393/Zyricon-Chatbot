@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zyricon - Premium Subscription Plans">
+    <title>Subscription Plans - Zyricon AI Chatbot</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="subscription.css">
+</head>
+<body>
+    <div class="pricing-wrapper">
+        <!-- Top Nav Menu -->
+        <header class="pricing-header">
+            <span class="logo font-outfit" onclick="goToMain()">Zyricon</span>
+            <nav class="nav-links">
+                <a href="index.html">Chat</a>
+                <a href="login.html">Login</a>
+                <a href="#" onclick="alert('Pricing details are simulated. Choosing a plan unlocks interface items locally.')">Details</a>
+            </nav>
+        </header>
+
+        <!-- Main Pricing Title area -->
+        <div class="title-area">
+            <div class="pill-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                </svg>
+                <span>Pricing</span>
+            </div>
+            <h1 class="font-outfit">Plans Made for Teams of All Sizes</h1>
+            <p>From startups to enterprises, choose the right plan to keep projects on track.</p>
+        </div>
+
+        <!-- Pricing Cards Section -->
+        <main class="cards-grid">
+            
+            <!-- CARD 1: Free -->
+            <div class="plan-card" id="cardFree">
+                <div class="card-top">
+                    <h2 class="plan-name font-outfit">Free</h2>
+                    <div class="price-row">
+                        <span class="currency">$</span>
+                        <span class="amount">0</span>
+                        <span class="period">Forever</span>
+                    </div>
+                    <p class="plan-desc">For individuals or small teams just getting started.</p>
+                    <button class="btn-select-plan border-style" onclick="selectPlan('Free')">Sign Up Now</button>
+                    <span class="bill-type">Billed monthly</span>
+                </div>
+                <div class="card-features">
+                    <h3>Free plan includes:</h3>
+                    <ul>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Up to 3 team members</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>2 active projects</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Basic task management</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Real-time collaboration</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>7-day version history (Backup)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CARD 2: Pro (Premium Glowing High-Glow Card) -->
+            <div class="plan-card highlighted" id="cardPro">
+                <div class="card-top">
+                    <h2 class="plan-name font-outfit">Pro</h2>
+                    <div class="price-row">
+                        <span class="currency">$</span>
+                        <span class="amount">9</span>
+                        <span class="period">/ user / month</span>
+                    </div>
+                    <p class="plan-desc">For growing teams who need better integration.</p>
+                    <button class="btn-select-plan solid-style" onclick="selectPlan('Pro')">Start Free Trial</button>
+                    <span class="bill-type">Billed monthly</span>
+                </div>
+                <div class="card-features">
+                    <h3>All free plan features, plus:</h3>
+                    <ul>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Unlimited team members</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Unlimited projects</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Priority-based workflows</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Advanced search filters</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>30-day version history</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CARD 3: Business -->
+            <div class="plan-card" id="cardBusiness">
+                <div class="card-top">
+                    <h2 class="plan-name font-outfit">Business</h2>
+                    <div class="price-row">
+                        <span class="currency">$</span>
+                        <span class="amount">19</span>
+                        <span class="period">/ user / month</span>
+                    </div>
+                    <p class="plan-desc">For companies that need robust security.</p>
+                    <button class="btn-select-plan border-style" onclick="selectPlan('Business')">Start Free Trial</button>
+                    <span class="bill-type">Billed monthly</span>
+                </div>
+                <div class="card-features">
+                    <h3>All pro plan features, plus:</h3>
+                    <ul>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Roles & permissions</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Admin dashboard</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Custom workflows</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Advanced analytics & reporting</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>180-day version history</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Script file link -->
+    <script src="subscription.js"></script>
+</body>
+</html>

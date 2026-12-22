@@ -1,0 +1,324 @@
+/* ==========================================================================
+   Zyricon Chatbot Stylesheet - Login Module
+   ========================================================================== */
+
+:root {
+    --bg-base: #0B0B0F;
+    --bg-surface: #121217;
+    --bg-input: rgba(255, 255, 255, 0.04);
+    
+    --text-primary: #FFFFFF;
+    --text-secondary: #A0A0AA;
+    --text-muted: #60606B;
+    
+    --accent-purple: #9D4EDD;
+    --accent-purple-glow: rgba(157, 78, 221, 0.3);
+    --border-glass: rgba(255, 255, 255, 0.08);
+    --border-glass-active: rgba(255, 255, 255, 0.16);
+    
+    --font-primary: 'Inter', sans-serif;
+    --font-display: 'Outfit', sans-serif;
+    --transition-smooth: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-primary);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Background Glowing Blob matching Image 2 style */
+.login-wrapper {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 40px;
+    background: radial-gradient(circle at 75% 50%, rgba(157, 78, 221, 0.18) 0%, transparent 55%);
+}
+
+/* Header style styling matching layout */
+.login-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 500;
+    transition: var(--transition-smooth);
+}
+
+.nav-links a:hover {
+    color: var(--text-primary);
+}
+
+/* Split content grid details */
+.login-container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    z-index: 5;
+}
+
+/* Left Panel */
+.panel-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-right: 60px;
+}
+
+.login-heading-area {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login-title {
+    font-size: 48px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #A0A0A0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.login-subtitle {
+    font-size: 18px;
+    color: var(--text-secondary);
+}
+
+.login-subtitle-accent {
+    font-size: 18px;
+    color: var(--text-muted);
+}
+
+/* Google Sign-in button details */
+.google-auth-btn {
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: transparent;
+    border: 1px solid var(--border-glass);
+    color: var(--text-primary);
+    padding: 12px 24px;
+    border-radius: 24px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+}
+
+.google-auth-btn:hover {
+    border-color: var(--text-primary);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.signup-footer-link {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+}
+
+.signup-footer-link a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 6px;
+    transition: var(--transition-smooth);
+}
+
+.signup-footer-link a:hover {
+    color: var(--accent-purple);
+    text-shadow: 0 0 8px var(--accent-purple-glow);
+}
+
+/* Right Panel form glass card matching Image 2 */
+.panel-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.glass-form-card {
+    background-color: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border-glass);
+    padding: 40px;
+    border-radius: 28px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    transition: var(--transition-smooth);
+}
+
+.glass-form-card:hover {
+    border-color: var(--border-glass-active);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-label {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.form-input {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border-glass);
+    color: var(--text-primary);
+    padding: 14px 18px;
+    border-radius: 16px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    outline: none;
+    transition: var(--transition-smooth);
+}
+
+.form-input:focus {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: var(--accent-purple);
+    box-shadow: 0 0 10px rgba(157, 78, 221, 0.2);
+}
+
+.form-extra-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12.5px;
+}
+
+.remember-me-chk {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.remember-me-chk input {
+    accent-color: var(--accent-purple);
+}
+
+.forgot-pass-link {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+.forgot-pass-link:hover {
+    color: var(--text-primary);
+}
+
+/* Button color matching Image 2 purple button card */
+.btn-login-submit {
+    background-color: #8A5CF5;
+    border: none;
+    color: var(--text-primary);
+    padding: 14px;
+    border-radius: 16px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    letter-spacing: 1px;
+}
+
+.btn-login-submit:hover {
+    background-color: var(--accent-purple);
+    box-shadow: 0 0 20px var(--accent-purple-glow);
+    transform: translateY(-2px);
+}
+
+/* Footer layout */
+.login-footer {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.copyright-badge {
+    background-color: rgba(138, 92, 245, 0.15);
+    border: 1px solid rgba(138, 92, 245, 0.25);
+    padding: 6px 16px;
+    border-radius: 14px;
+    font-size: 11px;
+    color: var(--accent-purple);
+}
+
+/* Responsive grid layout queries */
+@media (max-width: 768px) {
+    .login-wrapper {
+        padding: 20px;
+        overflow-y: auto;
+    }
+    
+    .login-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin: 40px 0;
+    }
+    
+    .panel-left {
+        padding-right: 0;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .google-auth-btn {
+        align-self: center;
+    }
+    
+    .panel-right {
+        justify-content: center;
+    }
+}

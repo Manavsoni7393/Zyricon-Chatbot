@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zyricon - Premium Login Page Module">
+    <title>Login - Zyricon AI Chatbot</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-wrapper">
+        <!-- Top Nav Menu -->
+        <header class="login-header">
+            <span class="logo font-outfit" onclick="goToMain()">Zyricon</span>
+            <nav class="nav-links">
+                <a href="#" onclick="goToMain()">Home</a>
+                <a href="subscription.html">Pricing</a>
+                <a href="#" onclick="alert('Zyricon AI is a local browser chatbot web application built for coding and testing.')">About</a>
+            </nav>
+        </header>
+
+        <!-- Main split screen content -->
+        <main class="login-container">
+            <!-- Left Info Panel -->
+            <section class="panel-left">
+                <div class="login-heading-area">
+                    <h1 class="login-title font-outfit">LOGIN</h1>
+                    <p class="login-subtitle">Hey welcome back!</p>
+                    <p class="login-subtitle-accent">We hope you had a great day</p>
+                </div>
+
+                <!-- Google sign in card button -->
+                <button class="google-auth-btn" id="btnGoogleLogin">
+                    <!-- Standard Multicolor Google Icon SVG -->
+                    <svg viewBox="0 0 48 48" width="20" height="20">
+                        <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+                        <path fill="#4285F4" d="M46.5 24c0-1.63-.15-3.2-.43-4.75H24v9h12.75c-.55 2.93-2.2 5.42-4.69 7.08l7.29 5.65C43.62 36.4 46.5 30.76 46.5 24z"/>
+                        <path fill="#FBBC05" d="M10.54 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.98-6.19z"/>
+                        <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.29-5.65c-2.05 1.37-4.68 2.19-8.6 2.19-6.26 0-11.57-4.22-13.46-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                    </svg>
+                    <span>Login with google</span>
+                </button>
+
+                <div class="signup-footer-link">
+                    <span>Not yet a member?</span>
+                    <a href="#" id="linkSignUp">Sign Up</a>
+                </div>
+            </section>
+
+            <!-- Right Glassmorphism Credentials Container -->
+            <section class="panel-right">
+                <div class="glass-form-card">
+                    <form class="login-form" id="loginForm" onsubmit="return false;">
+                        <div class="form-group">
+                            <label class="form-label" for="txtEmail">E-Mail</label>
+                            <input class="form-input" type="email" id="txtEmail" placeholder="E.g. coursecrates@gmail.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="txtPassword">Password</label>
+                            <input class="form-input" type="password" id="txtPassword" placeholder="E.g. coursecrates@gmail.com" required>
+                        </div>
+
+                        <!-- Forgot password & Remember me options -->
+                        <div class="form-extra-row">
+                            <label class="remember-me-chk">
+                                <input type="checkbox" id="chkRemember">
+                                <span>Remember Me</span>
+                            </label>
+                            <a href="#" class="forgot-pass-link" onclick="alert('Password recovery is disabled in this browser mockup.')">Forgot Password?</a>
+                        </div>
+
+                        <button class="btn-login-submit" type="submit" id="btnLogin">LOGIN</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- Purple Highlight Footer copyright bar -->
+        <footer class="login-footer">
+            <div class="copyright-badge">
+                <span>© Copyright 2026</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Login scripts -->
+    <script src="login.js"></script>
+</body>
+</html>
